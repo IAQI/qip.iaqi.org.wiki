@@ -1,4 +1,4 @@
 Welcome to the qip.iaqi.org wiki!
 
-https://github.com/IAQI/qip.iaqi.org/wiki/QIP-YouTube-Channels
+[List of YouTube channels](https://github.com/IAQI/qip.iaqi.org/wiki/QIP-YouTube-Channels)
 
