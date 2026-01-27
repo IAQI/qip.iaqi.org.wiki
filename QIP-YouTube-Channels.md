@@ -7,3 +7,4 @@
 | 2022 | https://www.youtube.com/@QIP-ru9od |
 | 2021 | https://youtube.com/playlist?list=PL5DZ45amUsqIaqE9EIemfc9LzeWzXnGY_&si=VbcEwTJNNzo2D4ei |
 | 2015 | https://www.youtube.com/@QIP-hq8vw | 
+| 2010 | https://video.ethz.ch/events/2010/qip |
